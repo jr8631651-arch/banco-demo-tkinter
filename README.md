@@ -5,7 +5,8 @@ Proyecto educativo. Use únicamente datos ficticios.
 ## Documentación
 - [Instalación y ejecución](docs/INSTALACION.md)
 - [Manual de usuario](docs/MANUAL_USUARIO.md)
-- [Evidencia de pruebas](docs/EVIDENCIA.md)
+- [Evidencia de pruebas automáticas](docs/EVIDENCIA.md)
+- [Evidencia en la interfaz, con capturas](docs/EVIDENCIA_INTERFAZ.md)
 - [Presentación y colaboración de clases](docs/PRESENTACION.md)
 - Inicialización de la base: `inicializar_bd.py` y `banco/esquema.sql`
 
